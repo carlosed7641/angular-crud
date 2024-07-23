@@ -1,0 +1,54 @@
+.list-row,
+.list-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.list-header {
+  padding: 20px;
+  background-color: #1f1f78;
+  color: #fff;
+  span {
+    font-weight: bold;
+  }
+}
+
+.list-row {
+
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+span {
+  width: 25%;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+
+  color: white;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+
+  &-edit {
+    background-color: #1f1f78;
+  }
+  &-remove {
+    background-color: red;
+  }
+}
+
+.list-empty {
+  padding: 20px;
+  text-align: center;
+  color: #ccc;
+}

@@ -1,0 +1,44 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "John Doe",
+      "email": "johndoe@gmail.com",
+      "age": 25,
+      "job": "Software Developer",
+      "password": "123456"
+    },
+    {
+      "id": "2",
+      "name": "Jane Doe",
+      "email": "janedoe@gmail.com",
+      "age": 23,
+      "job": "Web Developer",
+      "password": "123456"
+    },
+    {
+      "id": "3",
+      "name": "John Smith",
+      "email": "johnsmith@gmail.com",
+      "age": 30,
+      "job": "Data Scientist",
+      "password": "123456"
+    },
+    {
+      "id": "4",
+      "name": "Jane Smith",
+      "email": "janesmith@gmail.com",
+      "age": 28,
+      "job": "Backend Developer",
+      "password": "123456"
+    },
+    {
+      "id": "5",
+      "name": "Carlos Castro",
+      "email": "carloscastro@gmail.com",
+      "age": 24,
+      "job": "Frontend Developer",
+      "password": "Junior11"
+    }
+  ]
+}

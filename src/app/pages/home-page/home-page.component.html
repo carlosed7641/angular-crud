@@ -1,0 +1,16 @@
+<app-header />
+<section>
+  <h1>Bienvenido, {{user?.name}}</h1>
+  <div class="users">
+    <h2>Lista de usuarios ({{users.length}})</h2>
+    <p>
+      <b>Ordenar por: </b>
+      <select (change)="changeOrder(opt.value)" #opt>
+        @for (option of orderOptions; track $index) {
+          <option value="{{option}}" [selected]="selectedOrder === option">{{option}}</option>
+        }
+      </select>
+    </p>
+  </div>
+  <app-user-list [order]="selectedOrder" />
+</section>

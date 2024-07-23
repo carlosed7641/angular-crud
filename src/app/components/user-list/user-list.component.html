@@ -1,0 +1,23 @@
+<div class="list-header">
+  <span>Nombre </span>
+  <span>Correo</span>
+  <span>Edad</span>
+  <span>Trabajo</span>
+  <span>Acciones</span>
+</div>
+@for (user of users; track $index) {
+  <div class="list-row">
+    <span>{{user.name}} {{user.id == loggedUser?.id ? '(Tú)' : ''}}</span>
+    <span>{{user.email}}</span>
+    <span>{{user.age}}</span>
+    <span>{{user.job}}</span>
+    <span class="actions">
+      <button class="btn btn-edit" (click)="editUser(user.id)">Editar</button>
+      <button *ngIf="user.id !== loggedUser?.id" class="btn btn-remove" (click)="deleteUser(user.id)">Eliminar</button>
+    </span>
+  </div>
+} @empty {
+  <div class="list-empty">
+    No hay usuarios
+  </div>
+ }

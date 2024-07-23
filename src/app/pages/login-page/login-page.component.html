@@ -1,0 +1,15 @@
+<div class="container">
+  <form [formGroup]="loginForm" (ngSubmit)="onSignIn()">
+    <label>
+      Email
+      <input formControlName="email" type="email" placeholder="Escriba su email">
+    </label>
+    <label>
+      Contraseña
+      <input formControlName="password" type="{{passwordInputType}}" placeholder="Escriba su contraseña">
+      <span (click)="showPassword()">{{spanText}}</span>
+    </label>
+    <button type="submit" class="btn btn-primary">Ingresar</button>
+    <p *ngIf="error">Correo o contraseña incorrectos</p>
+  </form>
+</div>

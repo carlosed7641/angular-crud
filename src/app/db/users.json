@@ -1,0 +1,52 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "password": "123456",
+      "name": "John Cusguen",
+      "email": "johncusguen@gmail.com",
+      "age": 25,
+      "job": "Software Developer"
+    },
+    {
+      "id": "2",
+      "password": "123456",
+      "name": "Laura Dominguez",
+      "email": "laudom@gmail.com",
+      "age": 23,
+      "job": "Web Developer II"
+    },
+    {
+      "id": "3",
+      "password": "123456",
+      "name": "Andrés Márquez",
+      "email": "andresmarquez@gmail.com",
+      "age": 28,
+      "job": "Ingeniero de Desarrollo"
+    },
+    {
+      "id": "4",
+      "name": "Jane Smith",
+      "email": "janesmith@gmail.com",
+      "age": 28,
+      "job": "Backend Developer",
+      "password": "123456"
+    },
+    {
+      "id": "5",
+      "password": "Junior11",
+      "name": "Carlos Castro",
+      "email": "carloscastro@gmail.com",
+      "age": 24,
+      "job": "Frontend Developer"
+    },
+    {
+      "id": "gnne54y3q0q",
+      "password": "123456",
+      "name": "David Pérez",
+      "email": "davidperez@gmail.com",
+      "age": 33,
+      "job": "Lider de Proyectos"
+    }
+  ]
+}

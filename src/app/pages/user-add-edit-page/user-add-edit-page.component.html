@@ -1,0 +1,23 @@
+<app-header />
+<section>
+  <h2>{{editMode ? 'Editar' : 'Agregar'}} usuario</h2>
+  <form [formGroup]="userForm" (ngSubmit)="onSubmit()">
+    <label>
+      Nombre
+      <input formControlName="name" [value]="userForm.controls.name.value" type="text" placeholder="Escriba su nombre">
+    </label>
+    <label>
+      Correo
+      <input formControlName="email" type="email" placeholder="Escriba su correo">
+    </label>
+    <label>
+      Edad
+      <input formControlName="age" type="number" min="18" placeholder="Escriba su edad">
+    </label>
+    <label>
+      Cargo
+      <input formControlName="job" type="text" placeholder="Escriba su cargo">
+    </label>
+    <button type="submit">{{editMode ? 'Editar' : 'Agregar'}}</button>
+  </form>
+</section>
